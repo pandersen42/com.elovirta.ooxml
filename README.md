@@ -3,6 +3,18 @@ DITA to Word plug-in
 
 A DITA-OT plug-in to generate [Office Open XML (OOXML)](https://en.wikipedia.org/wiki/Office_Open_XML) output from DITA source.
 
+> **About this fork.** The `codex2-fixes` branch is Jarno Elovirta's plug-in as its `master` branch stood at
+> commit 7d1c615 (April 2023), with fixes made for the Codex 2 DITA editor. Release 1.4.0 doesn't run on
+> DITA-OT 4.4.2; this branch does. See [FORK.md](FORK.md) for what changed. The original is at
+> [jelovirt/com.elovirta.ooxml](https://github.com/jelovirt/com.elovirta.ooxml), and like it, this fork is
+> under the Apache License 2.0.
+>
+> To install this branch:
+>
+> ```shell
+> $ dita --install https://github.com/pandersen42/com.elovirta.ooxml/archive/refs/heads/codex2-fixes.zip
+> ```
+
 Installation
 ------------
 
